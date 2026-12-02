@@ -1,6 +1,6 @@
-# Customer Behaviour Analysis
+# Customer Behavior Analysis
 
-An end-to-end analysis of customer shopping behaviour using **Python, SQL (PostgreSQL) and Power BI**. The project cleans the raw data, answers 10 business questions with SQL, and presents the findings in an interactive dashboard.
+An end-to-end analysis of customer shopping behavior using **Python, SQL (PostgreSQL) and Power BI**. The project cleans the raw data, answers 10 business questions with SQL, and presents the findings in an interactive dashboard.
 
 > Personal learning project built on a public customer shopping dataset.
 

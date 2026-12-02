@@ -6,7 +6,7 @@ An end-to-end analysis of customer shopping behaviour using **Python, SQL (Postg
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Dataset
 

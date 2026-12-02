@@ -82,7 +82,7 @@ customer-behaviour-analysis/
 ├── customer_shopping_behaviour_analysis.ipynb
 ├── customer_behavior_analysis.sql
 ├── customer.pbix
-└── dashboard.png
+└── Dashboard.png
 ```
 
 ## How to Run
